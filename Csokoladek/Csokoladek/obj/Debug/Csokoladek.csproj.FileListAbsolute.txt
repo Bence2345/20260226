@@ -1,0 +1,11 @@
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\bin\Debug\Csokoladek.exe.config
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\bin\Debug\Csokoladek.exe
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\bin\Debug\Csokoladek.pdb
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\obj\Debug\Csokoladek.csproj.AssemblyReference.cache
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\obj\Debug\Csokoladek.Form1.resources
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\obj\Debug\Csokoladek.Properties.Resources.resources
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\obj\Debug\Csokoladek.csproj.GenerateResource.cache
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\obj\Debug\Csokoladek.csproj.CoreCompileInputs.cache
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\obj\Debug\Csokoladek.exe
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\obj\Debug\Csokoladek.pdb
+C:\Users\uhrben042\Downloads\viszga\Csokoladek\Csokoladek\obj\Debug\Csokoladek.Form2.resources
