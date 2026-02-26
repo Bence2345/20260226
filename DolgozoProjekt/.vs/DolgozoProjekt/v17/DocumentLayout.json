@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\uhrben042\\Downloads\\viszga\\DolgozoProjekt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5242EECF-4C83-4D91-82BD-04153B49C542}|DolgozoProjekt\\DolgozoProjekt.csproj|c:\\users\\uhrben042\\downloads\\viszga\\dolgozoprojekt\\dolgozoprojekt\\dolgozok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5242EECF-4C83-4D91-82BD-04153B49C542}|DolgozoProjekt\\DolgozoProjekt.csproj|solutionrelative:dolgozoprojekt\\dolgozok.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5242EECF-4C83-4D91-82BD-04153B49C542}|DolgozoProjekt\\DolgozoProjekt.csproj|c:\\users\\uhrben042\\downloads\\viszga\\dolgozoprojekt\\dolgozoprojekt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5242EECF-4C83-4D91-82BD-04153B49C542}|DolgozoProjekt\\DolgozoProjekt.csproj|solutionrelative:dolgozoprojekt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dolgozok.cs",
+              "DocumentMoniker": "C:\\Users\\uhrben042\\Downloads\\viszga\\DolgozoProjekt\\DolgozoProjekt\\Dolgozok.cs",
+              "RelativeDocumentMoniker": "DolgozoProjekt\\Dolgozok.cs",
+              "ToolTip": "C:\\Users\\uhrben042\\Downloads\\viszga\\DolgozoProjekt\\DolgozoProjekt\\Dolgozok.cs",
+              "RelativeToolTip": "DolgozoProjekt\\Dolgozok.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T13:39:12.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\uhrben042\\Downloads\\viszga\\DolgozoProjekt\\DolgozoProjekt\\Program.cs",
+              "RelativeDocumentMoniker": "DolgozoProjekt\\Program.cs",
+              "ToolTip": "C:\\Users\\uhrben042\\Downloads\\viszga\\DolgozoProjekt\\DolgozoProjekt\\Program.cs",
+              "RelativeToolTip": "DolgozoProjekt\\Program.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAowGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T13:38:50.483Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

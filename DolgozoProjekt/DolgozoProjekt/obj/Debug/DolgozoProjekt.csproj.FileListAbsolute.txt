@@ -1,0 +1,7 @@
+C:\Users\uhrben042\Downloads\viszga\DolgozoProjekt\DolgozoProjekt\bin\Debug\DolgozoProjekt.exe.config
+C:\Users\uhrben042\Downloads\viszga\DolgozoProjekt\DolgozoProjekt\bin\Debug\DolgozoProjekt.exe
+C:\Users\uhrben042\Downloads\viszga\DolgozoProjekt\DolgozoProjekt\bin\Debug\DolgozoProjekt.pdb
+C:\Users\uhrben042\Downloads\viszga\DolgozoProjekt\DolgozoProjekt\obj\Debug\DolgozoProjekt.csproj.AssemblyReference.cache
+C:\Users\uhrben042\Downloads\viszga\DolgozoProjekt\DolgozoProjekt\obj\Debug\DolgozoProjekt.csproj.CoreCompileInputs.cache
+C:\Users\uhrben042\Downloads\viszga\DolgozoProjekt\DolgozoProjekt\obj\Debug\DolgozoProjekt.exe
+C:\Users\uhrben042\Downloads\viszga\DolgozoProjekt\DolgozoProjekt\obj\Debug\DolgozoProjekt.pdb
